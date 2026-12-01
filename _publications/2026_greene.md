@@ -7,7 +7,7 @@ image: "/static/img/pub/2026_greene.jpg"
 tags:
   - Enzyme Mechanism
 pmid: "42862727"
-# pmcid: #""
+pmcid: "PMC13657631"
 biorxiv: "2025.07.04.663231"
 pdf: "http://cdn.fraserlab.com/publications/2026_greene.pdf"
 paired_maps_and_models:
