@@ -10,6 +10,10 @@
   link: "/reviews"
   group: reviews
 
+- name: software
+  link: "/software"
+  group: software
+
 - name: members
   link: "/members"
   group: members
