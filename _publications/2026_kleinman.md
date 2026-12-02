@@ -1,13 +1,13 @@
 ---
-title: "Structural modification of oxazolidinone antibiotics alters nascent peptide stalling preference and peptide trajectory through the ribosome"
-authors: "Kleinman JI, **Raskar T**, Klepacki D, Szal T, Vazquez-Laslop N, Mankin AS, **Fraser JS**, Galonic Fujimori D"
-#journal:
-pub_date: "2026-02-18"
+title: "Modified oxazolidinone antibiotics exhibit altered context-specific ribosome stalling"
+authors: "Kleinman JI, **Oken AC, Raskar T**, Klepacki D, Vazquez-Laslop N, Mankin AS, **Fraser JS**, Galonic Fujimori D"
+journal: "Nature Chemical Biology"
+pub_date: "2026-12-01"
 image: "/static/img/pub/2026_kleinman.jpg"
 tags:
   - Ribosome Structure
   - Drug Discovery
-#pmid:
+pmid: "43120091"
 #pmcid:
 biorxiv: "2026.02.16.706219"
 #pdf:
