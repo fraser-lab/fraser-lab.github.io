@@ -2,7 +2,7 @@
 title: Software
 layout: default
 group: software
-description: Open-source software from the Fraser Lab - sampleworks for experimentally guided ensemble generation, the Bandicoot model-building program, and tools for cryo-EM validation and refinement, solution scattering and modified-nucleotide detection.
+description: Open-source software from the Fraser Lab - sampleworks for experimentally guided ensemble generation, the Bandicoot model-building program, qFit for multiconformer modeling, and tools for cryo-EM validation and refinement, solution scattering and modified-nucleotide detection.
 ---
 
 # Software
@@ -45,6 +45,25 @@ Prebuilt for macOS (Apple Silicon), Linux (x86-64) and Windows 11.
 <li><a href="https://github.com/fraser-lab/bandicoot/releases/latest/" target="_blank" rel="noopener">Latest release</a></li>
 <li><a href="https://fraserlab.com/bandicoot">Website</a></li>
 <li><a href="https://github.com/fraser-lab/bandicoot" target="_blank" rel="noopener">GitHub</a></li>
+</ul>
+</div>
+</div>
+
+## qFit
+
+<div class="row">
+<div class="col-sm-8">
+
+Automated multiconformer modeling from X-ray and cryo-EM maps. A crystal structure averages over every conformation in the crystal; qFit searches a very large number of combinations of side-chain conformers, backbone fragments and ligand conformations to find the set that explains the density locally, and writes them out as alternate conformations. It models proteins (`qfit_protein`) and small-molecule ligands, including macrocycles and fragments (`qfit_ligand`).
+
+Installs with mamba on Linux and macOS. The refinement scripts need Phenix.
+
+</div>
+<div class="col-sm-4">
+<ul>
+<li><a href="https://github.com/ExcitedStates/qfit-3.0/releases/latest/" target="_blank" rel="noopener">Latest release</a></li>
+<li><a href="https://github.com/ExcitedStates/qfit-3.0" target="_blank" rel="noopener">GitHub</a></li>
+<li><a href="https://doi.org/10.7554/eLife.90606.3" target="_blank" rel="noopener">Paper</a> (Wankowicz <i>et al.</i>, <i>eLife</i> 2024)</li>
 </ul>
 </div>
 </div>
