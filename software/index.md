@@ -118,33 +118,3 @@ Analysis of solution X-ray scattering data, focused on time-resolved and tempera
 </div>
 </div>
 
-#### Rosetta EM refinement
-
-<div class="row">
-<div class="col-sm-8">
-
-Scripts for running local and global refinement of models into cryo-EM maps with Rosetta.
-
-</div>
-<div class="col-sm-4">
-<ul>
-<li><a href="https://github.com/fraser-lab/ROSETTA_EM_REFINEMENT" target="_blank" rel="noopener">GitHub</a></li>
-</ul>
-</div>
-</div>
-
-#### PLUMED EM MD
-
-<div class="row">
-<div class="col-sm-8">
-
-Scripts that simplify setting up and running [PLUMED EM](https://doi.org/10.1016/j.bpj.2018.02.028) molecular dynamics simulations.
-
-</div>
-<div class="col-sm-4">
-<ul>
-<li><a href="https://github.com/fraser-lab/plumed_em_md" target="_blank" rel="noopener">GitHub</a></li>
-<li><a href="https://pubmed.ncbi.nlm.nih.gov/31072936/" target="_blank" rel="noopener">Paper</a> (Eshun-Wilson <i>et al.</i>, <i>PNAS</i> 2019)</li>
-</ul>
-</div>
-</div>
