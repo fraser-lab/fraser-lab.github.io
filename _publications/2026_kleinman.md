@@ -10,7 +10,7 @@ tags:
 pmid: "43120091"
 #pmcid:
 biorxiv: "2026.02.16.706219"
-#pdf:
+pdf: "http://cdn.fraserlab.com/publications/2026_kleinman.pdf"
 links:
   - name: "Fujimori lab @ UC San Francisco"
     url: "https://fujimorilab.ucsf.edu"
