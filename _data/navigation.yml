@@ -2,25 +2,13 @@
   link: "/research"
   group: research
 
-- name: publications
-  link: "/publications"
-  group: publications
-
-- name: reviews
-  link: "/reviews"
-  group: reviews
-
-- name: software
-  link: "/software"
-  group: software
-
 - name: members
   link: "/members"
   group: members
 
-- name: teaching
-  link: "/courses"
-  group: courses
+- name: publications
+  link: "/publications"
+  group: publications
 
 - name: philosophy
   link: "/philosophy"
@@ -29,6 +17,18 @@
 - name: blogs
   link: "/news"
   group: news
+
+- name: reviews
+  link: "/reviews"
+  group: reviews
+
+- name: teaching
+  link: "/courses"
+  group: courses
+
+- name: software
+  link: "/software"
+  group: software
 
 - name: contact
   link: "/contact"
