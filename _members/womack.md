@@ -14,7 +14,7 @@ email: taylor.womack (at) ucsf.edu
 #website:
 #UCSF:
 #twitter: 
-#linkedin: 
+linkedin: taylor-womack-177208290
 github: twomac
 orcid: 0009-0004-1020-0839
 description: "Taylor graduated from UCLA with a degree in Biophysics. During his undergraduate training, he worked on computational models of the preBötzinger Complex neural circuit under the mentorship of the late [Dr. Alexander Levine](http://alevine.chem.ucla.edu/). Afterwards, Taylor pursued a masters in Theoretical Physics at Utrecht University in the Netherlands, where he completed his thesis on pattern formation in growing bacterial colonies under the mentorship of [Dr. Joost de Graaf](https://webspace.science.uu.nl/~graaf156/group.html) and [Dr. Tyler Shendruk](https://tnshendruk.com/) (University of Edinburgh). Following his masters, Taylor completed a research internship at the Vienna Doctoral School of Physics on the sympathetic cooling of nanobioparticles under the mentorship of [Dr. Markus Arndt](https://www.quantumnano.at/) and [Dr. Benjamin Stickler](https://www.uni-ulm.de/en/nawi/institute-for-complex-quantum-systems/team/members-of-the-institute/prof-dr-benjamin-stickler/) (Ulm University).
