@@ -71,6 +71,9 @@ Co-first authors are marked with &#42; so we check for &#42;** which indicates a
 			{% elsif publication.stacks %}
 			<i>The Stacks,</i>
 				{{publication.pub_date | split: "-" | first }}
+			{% elsif publication.openreview %}
+			<i>OpenReview,</i>
+				{{publication.pub_date | split: "-" | first }}
 			{% else %}
 			<i>Preprint,</i>
 				{{publication.pub_date | split: "-" | first }}
@@ -162,6 +165,11 @@ Co-first authors are marked with &#42; so we check for &#42;** which indicates a
 		<!--OSF - optional -->
 		{% if publication.osf %}
 		<li>OSF Preprint: <a href="https://osf.io/{{publication.osf}}" title = "OSF Preprint: {{publication.osf}} (opens in new tab)" target="_blank" rel="noopener"> {{publication.osf}}</a></li>
+		{% endif %}
+
+		<!--OpenReview - optional -->
+		{% if publication.openreview and publication.openreview != "" %}
+		<li>OpenReview Preprint: <a href="https://openreview.net/forum?id={{publication.openreview}}" title = "OpenReview Preprint: {{publication.openreview}} (opens in new tab)" target="_blank" rel="noopener"> {{publication.openreview}}</a></li>
 		{% endif %}
 
 		<!-- SBGrid Datasets - optional -->
