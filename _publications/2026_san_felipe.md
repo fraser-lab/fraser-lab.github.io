@@ -1,14 +1,15 @@
 ---
-title: "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS CoV 2 Orf9b with small molecules"
+title: "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules"
 authors: "**San Felipe CJ**, Verba KA, Krogan NJ, Grabe M, **Fraser JS**"
-#journal:
-pub_date: "2026-04-27"
+journal: "eLife"
+pub_date: "2026-12-15"
 image: "/static/img/pub/2026_san_felipe.jpg"
 tags:
   - "Drug Discovery"
-#pmid:
+pmid: "43190576"
 #pmcid:
 biorxiv: "2026.04.27.721040"
+pdf: "http://cdn.fraserlab.com/publications/2026_san_felipe.pdf"
 pdbs:
   - "13TC"
   - "13TD"
